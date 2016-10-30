@@ -15,4 +15,4 @@ GatewayPorts yes
 然后重启SSH：sudo service ssh restart
 
 最后一步，设置端口转发
-ssh -R 80:localhost:8080 root@43.224.35.210 -p 12580
+ssh -R 80:localhost:8080 root@43.224.XXX.XXX -p 12580
